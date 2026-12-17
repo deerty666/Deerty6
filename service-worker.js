@@ -1,4 +1,4 @@
-const CACHE_NAME = "deerty-v26";
+const CACHE_NAME = "deerty-v27";
 
 const FILES_TO_CACHE = [
   "/",
